@@ -1,0 +1,6 @@
+task,split_seed,optimizer,budget,n_pool,n_distinct,frac_in_trainA,frac_in_trainR,frac_in_test
+NK-K2,0,ga,1000,100,48,0.18,0.0,0.0
+NK-K2,0,ga,10000,100,1,0.0,0.0,0.0
+NK-K2,0,ga,100000,100,1,0.0,0.0,0.0
+NK-K2,0,hillclimb,10000,100,92,0.0,0.0,0.0
+NK-K2,0,hillclimb,100000,100,44,0.0,0.0,0.0

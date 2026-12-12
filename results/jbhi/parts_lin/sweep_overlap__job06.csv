@@ -1,0 +1,7 @@
+task,split_seed,optimizer,budget,n_pool,n_distinct,frac_in_trainA,frac_in_trainR,frac_in_test
+TFBind8-CRX,0,ga,1000,100,38,0.6,0.25,0.15
+TFBind8-CRX,0,ga,10000,100,2,0.0,0.91,0.09
+TFBind8-CRX,0,ga,100000,100,1,0.0,0.0,1.0
+TFBind8-CRX,0,hillclimb,1000,100,87,0.73,0.2,0.1
+TFBind8-CRX,0,hillclimb,10000,100,15,0.18,0.59,0.39
+TFBind8-CRX,0,hillclimb,100000,100,15,0.18,0.59,0.39

@@ -1,0 +1,8 @@
+model,kind,n_train,test_r2
+mcherry_A,cnn,38359,0.47417660652609006
+mcherry_B,kmerlin,28769,0.2819122211924613
+mcherry_R0,cnn,115080,0.5559390223365253
+mcherry_R1,tfm,115080,0.15072167056984653
+mcherry_R2,cnn,115080,0.5442644490292835
+mcherry_R_ensemble,"mean(R0,R1,R2)",115080,0.5162530764024952
+GATE,mCherry R_ensemble R2 >= 0.5,,PASS

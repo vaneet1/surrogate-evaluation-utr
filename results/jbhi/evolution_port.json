@@ -1,0 +1,24 @@
+{
+ "evolution_model": {
+  "input_len": 54,
+  "channel_order": "ACGT",
+  "context": "flank",
+  "corr_selection": 0.9388492548563668,
+  "corr_verification": 0.9350152586299917,
+  "affine_slope": 1.5001442133828995,
+  "affine_intercept": 6.071276310579564,
+  "r2_verification": 0.8740869123296707,
+  "comparison": "against assay labels on held-out random sequences, not against outputs of the original implementation"
+ },
+ "retrained_evolution_model": {
+  "input_len": 54,
+  "channel_order": "ACGT",
+  "context": "flank",
+  "corr_selection": 0.9270038863680378,
+  "corr_verification": 0.9229449845679972,
+  "affine_slope": 1.448357558380468,
+  "affine_intercept": 6.580471758799111,
+  "r2_verification": 0.8515392360907104,
+  "comparison": "against assay labels on held-out random sequences, not against outputs of the original implementation"
+ }
+}

@@ -1,0 +1,6 @@
+task,split_seed,optimizer,budget,n_pool,n_distinct,frac_in_trainA,frac_in_trainR,frac_in_test
+TFBind8-GFI1,0,ga,1000,100,41,0.58,0.33,0.09
+TFBind8-GFI1,0,ga,10000,100,1,1.0,0.0,0.0
+TFBind8-GFI1,0,ga,100000,100,1,1.0,0.0,0.0
+TFBind8-GFI1,0,hillclimb,10000,100,23,0.39,0.47,0.14
+TFBind8-GFI1,0,hillclimb,100000,100,23,0.39,0.47,0.14

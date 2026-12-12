@@ -1,0 +1,7 @@
+task,split_seed,optimizer,budget,n_pool,n_distinct,frac_in_trainA,frac_in_trainR,frac_in_test
+TFBind8-EGR2,0,ga,1000,100,39,0.54,0.38,0.08
+TFBind8-EGR2,0,ga,10000,100,1,0.0,1.0,0.0
+TFBind8-EGR2,0,ga,100000,100,1,0.0,1.0,0.0
+TFBind8-EGR2,0,hillclimb,1000,100,88,0.68,0.29,0.03
+TFBind8-EGR2,0,hillclimb,10000,100,11,0.24,0.54,0.22
+TFBind8-EGR2,0,hillclimb,100000,100,11,0.24,0.54,0.22

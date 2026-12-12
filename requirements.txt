@@ -1,0 +1,7 @@
+torch
+numpy
+pandas
+scikit-learn
+pyarrow
+openpyxl
+# mrna-bench   # only needed by 06_second_task_replication.py (pip install mrna-bench)

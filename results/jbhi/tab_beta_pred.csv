@@ -1,0 +1,7 @@
+evaluator,beta_source,n,med_abs_err,frac_within_015
+heterogeneous,held-out slice,65,0.35081765809304233,0.2
+heterogeneous,search region,65,0.40865423655132327,0.15384615384615385
+kmer_ridge,held-out slice,65,0.7269337270595684,0.07692307692307693
+kmer_ridge,search region,65,0.6187517851320017,0.18461538461538463
+same_family_cnn,held-out slice,65,0.13745593666090739,0.5846153846153846
+same_family_cnn,search region,65,0.0689418325229858,0.6615384615384615
